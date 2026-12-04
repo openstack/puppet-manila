@@ -1,12 +1,9 @@
-Team and repository tags
-========================
+puppet-manila
+=============
 
-[![Team and repository tags](https://governance.openstack.org/tc/badges/puppet-manila.svg)](https://governance.openstack.org/tc/reference/tags/index.html)
+![Repository tags](https://governance.openstack.org/tc/badges/puppet-manila.svg)
 
 <!-- Change things from this point on -->
-
-manila
-=======
 
 #### Table of Contents
 
